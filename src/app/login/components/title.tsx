@@ -2,22 +2,18 @@
 
 import Image from "next/image";
 
-import logo from "@public/pictures/login/logo.png";
-
-const loginTitle = {
-  title: "زیبایی به سبک",
-  text: "متنوع ترین کالکشن خانه و آشپزخانه و دکوراسیون",
-  image: logo,
-};
+import { mockLoginTitle } from "../data/mock-login";
 
 export function Title() {
   return (
-    <div className=" flex flex-col items-center gap-y-3">
+    <div className=" flex flex-col items-center gap-y-2 md:gap-y-3">
       <div className="flex items-center gap-x-1">
-        <p className="text-3xl text-gray-800">{loginTitle.title}</p>
-        <Image alt="logo" src={loginTitle.image} className="w-25" />
+        <p className="text-lg xs:text-xl md:text-2xl 2xl:text-3xl text-gray-800">
+          {mockLoginTitle.title}
+        </p>
+        <Image alt="logo" src={mockLoginTitle.image} className="w-18 xs:w-20 md:w-22 2xl:w-25" />
       </div>
-      <p className="text-base text-gray-600">{loginTitle.text}</p>
+      <p className="text-xs xs:text-sm md:text-base text-gray-600">{mockLoginTitle.text}</p>
     </div>
   );
 }

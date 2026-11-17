@@ -15,7 +15,7 @@ export default function LoginPage() {
   return (
     <div
       dir="rtl"
-      className="flex flex-col justify-center items-center gap-y-7 bg-gray-100 bg-[url('/pictures/login/Texture.png')] h-screen bg-cover"
+      className="flex flex-col justify-center items-center gap-y-5 xs:gap-y-6 lg:gap-y-7 bg-gray-100 bg-[url('/pictures/login/Texture.png')] h-screen bg-cover"
     >
       <Title />
       <div className="flex justify-center w-full">
