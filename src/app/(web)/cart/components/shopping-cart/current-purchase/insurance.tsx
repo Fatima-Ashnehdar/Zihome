@@ -1,6 +1,6 @@
 /**@format */
 
-import { InsuranceModal } from "@/app/products/[id]/components/modal/InsuranceModal";
+import { InsuranceModal } from "@/app/(web)/products/[id]/components/modal/InsuranceModal";
 
 import { Button } from "@/components/ui/button";
 

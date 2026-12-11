@@ -8,11 +8,11 @@ import { Filter } from "@/app/(dashboard)/components/filter";
 
 export function WalletTransactions() {
   return (
-    <div className="flex flex-col gap-y-6 border rounded-xl px-5 py-5">
+    <section className="flex flex-col gap-y-6 border rounded-xl px-5 py-5">
       <TransactionsTitle />
       <Separator />
       <Filter />
       <TransactionsTable />
-    </div>
+    </section>
   );
 }

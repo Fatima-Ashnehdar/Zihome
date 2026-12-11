@@ -13,7 +13,7 @@ import { useLoginStore } from "./store/useLoginStore";
 export default function LoginPage() {
   const page = useLoginStore((state) => state.page);
   return (
-    <div
+    <main
       dir="rtl"
       className="flex flex-col justify-center items-center gap-y-7 bg-gray-100 bg-[url('/pictures/login/Texture.png')] h-screen bg-cover"
     >
@@ -24,6 +24,6 @@ export default function LoginPage() {
         {page === "loginWith-password" && <LoginWithPassword />}
         {page === "change-password" && <ChangePassword />}
       </div>
-    </div>
+    </main>
   );
 }

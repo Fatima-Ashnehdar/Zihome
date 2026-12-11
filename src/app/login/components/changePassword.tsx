@@ -25,7 +25,7 @@ export function ChangePassword() {
       action={action}
       className="flex flex-col gap-y-12 bg-white w-[31%] rounded-2xl px-10 py-12"
     >
-      <p className="text-base text-gray-800">{mockChangePassword.title}</p>
+      <h2 className="text-base text-gray-800">{mockChangePassword.title}</h2>
       <div className="flex flex-col gap-y-6">
         <div className="flex flex-col gap-y-2 relative">
           <p className="text-sm text-gray-900">{mockChangePassword.labelFirst}</p>
@@ -47,9 +47,6 @@ export function ChangePassword() {
               <Eye className="size-5 text-gray-500" />
             )}
           </Button>
-          {/* <Button variant={"ghost"} className="absolute top-8.5 left-1">
-            <Eye className="size-5 text-gray-500" />
-          </Button> */}
         </div>
         <div className="flex flex-col gap-y-2">
           {mockChangePassword.lists.map((list) => (
@@ -78,9 +75,6 @@ export function ChangePassword() {
               <Eye className="size-5 text-gray-500" />
             )}
           </Button>
-          {/* <Button variant={"ghost"} className="absolute top-8.5 left-1">
-            <Eye className="size-5 text-gray-500" />
-          </Button> */}
         </div>
         <Button variant={"fillDisable"} size={"xl"} onClick={() => setPage("loginWith-password")}>
           <p>تغییر رمز عبور</p>

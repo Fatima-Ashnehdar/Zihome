@@ -6,7 +6,7 @@ import Link from "next/link";
 
 export function KitchenAppliances() {
   return (
-    <div className="flex flex-col gap-y-6 w-[70%] pt-5">
+    <section className="flex flex-col gap-y-6 w-[70%] pt-5">
       <Link href={mockKitchenAppliances.link}>
         <div className="flex items-center gap-x-2">
           <p className="text-base text-primary cursor-pointer">{mockKitchenAppliances.title}</p>
@@ -31,6 +31,6 @@ export function KitchenAppliances() {
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 }

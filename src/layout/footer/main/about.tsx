@@ -11,8 +11,8 @@ import { toRialMoney } from "@/app/(web)/products/(shop)/utils";
 export function FooterAbout() {
   return (
     <div className="flex flex-col gap-y-3 sm:gap-y-5">
-      <Image alt="logo-picture" src={mockAbout.picture} className="w-[20%] lg:w-[24%]" />
-      <p className="text-xs xs:text-sm sm:text-base text-gray-900 font-bold">{mockAbout.title}</p>
+      <Image alt="لوگوی ZHome" src={mockAbout.picture} className="w-[20%] lg:w-[24%]" />
+      <h2 className="text-xs xs:text-sm sm:text-base text-gray-900 font-bold">{mockAbout.title}</h2>
       <div className="flex flex-col gap-y-1 sm:gap-y-2">
         {mockAbout.paragraphLines.map((line) => (
           <p key={line.id} className={line.color}>

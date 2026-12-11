@@ -6,9 +6,9 @@ import { transactionTitle } from "../../data/mock-wallet";
 
 export function TransactionsTitle() {
   return (
-    <div className="flex items-center gap-x-2">
+    <section className="flex items-center gap-x-2">
       <CreditCard className="text-gray-600" />
-      <p className="text-base text-gray-900">{transactionTitle.title}</p>
-    </div>
+      <h2 className="text-base text-gray-900">{transactionTitle.title}</h2>
+    </section>
   );
 }

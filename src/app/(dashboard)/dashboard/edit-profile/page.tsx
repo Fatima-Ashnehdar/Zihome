@@ -10,9 +10,9 @@ import { ProfileInputGroup } from "./components/inputGroup";
 export default function DashboardProfile() {
   const [isEditing, setIsEditing] = useState(false);
   return (
-    <div className="flex flex-col gap-y-3">
+    <main className="flex flex-col gap-y-3">
       {!isEditing && <AccountInformation onEdit={() => setIsEditing(true)} />}
       {isEditing && <ProfileInputGroup />}
-    </div>
+    </main>
   );
 }

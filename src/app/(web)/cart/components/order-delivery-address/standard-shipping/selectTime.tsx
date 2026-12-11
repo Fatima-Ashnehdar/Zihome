@@ -11,7 +11,7 @@ export function SelectTime() {
     <div className="flex flex-col gap-y-10">
       <div className="flex items-center gap-x-2">
         <ClockFading className="size-5 text-gray-600" />
-        <p className="text-base text-gray-950">{mockSelectDeliveryTime.title}</p>
+        <h2 className="text-base text-gray-950">{mockSelectDeliveryTime.title}</h2>
       </div>
       <div className="flex flex-col gap-y-5">
         {mockSelectDeliveryTime.time.map((item) => (

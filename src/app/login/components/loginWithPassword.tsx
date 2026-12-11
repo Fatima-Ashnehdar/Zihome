@@ -27,7 +27,7 @@ export function LoginWithPassword() {
       action={action}
       className="flex flex-col gap-y-12 bg-white w-[31%] rounded-2xl px-10 py-12"
     >
-      <p className="text-base text-gray-800">{mockLoginWithPassword.title}</p>
+      <h2 className="text-base text-gray-800">{mockLoginWithPassword.title}</h2>
       <div className="flex flex-col gap-y-9">
         <div className="flex flex-col gap-y-2 relative">
           <p className="text-sm text-gray-900">{mockLoginWithPassword.label}</p>
@@ -52,9 +52,6 @@ export function LoginWithPassword() {
           {state?.errors?.password && (
             <p className="text-xs text-red-500 mt-1">{state.errors.password[0]}</p>
           )}
-          {/* <Button variant={"ghost"} className="absolute top-8 left-1.5">
-            <Eye className="size-5 text-gray-500" />
-          </Button> */}
         </div>
         <div className="flex flex-col items-start gap-y-4">
           <Button variant={"ghost"} onClick={() => setPage("register")}>

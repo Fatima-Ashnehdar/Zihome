@@ -9,15 +9,15 @@ import { ModalIncreaseBalance } from "./modal/increaseBalance";
 
 export function WalletAccountBalance() {
   return (
-    <div className="flex justify-between items-center border rounded-xl px-5 py-4">
+    <section className="flex justify-between items-center border rounded-xl px-5 py-4">
       <div className="flex items-center gap-x-8">
-        <p className="text-base text-gray-800">{accountBalance.title}</p>
+        <h2 className="text-base text-gray-800">{accountBalance.title}</h2>
         <p className="text-sm text-gray-600">{toRialMoney(accountBalance.balance)} تومان </p>
       </div>
       <div className="flex gap-x-4">
         <ModalIncreaseBalance />
         <ModalWalletActivation />
       </div>
-    </div>
+    </section>
   );
 }

@@ -10,7 +10,7 @@ const discountCode = {
 export function DiscountCode() {
   return (
     <div className="flex flex-col gap-y-4">
-      <p className="text-base text-gray-950">{discountCode.title}</p>
+      <h2 className="text-base text-gray-950">{discountCode.title}</h2>
       <div className="flex justify-between gap-x-6 border rounded-xl py-9 px-7 bg-white">
         <div className="flex flex-col gap-y-2 w-full">
           <p className="text-base text-gray-900">کد تخفیف</p>

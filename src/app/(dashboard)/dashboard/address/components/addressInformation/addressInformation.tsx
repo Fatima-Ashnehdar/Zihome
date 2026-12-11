@@ -7,10 +7,10 @@ import { Addresses } from "./addresses";
 
 export function AddressInformation() {
   return (
-    <div className="flex flex-col gap-y-6 border rounded-xl p-5">
+    <section className="flex flex-col gap-y-6 border rounded-xl p-5">
       <AddressInformationTitle />
       <Separator />
       <Addresses />
-    </div>
+    </section>
   );
 }

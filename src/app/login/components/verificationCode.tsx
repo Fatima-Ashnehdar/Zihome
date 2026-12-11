@@ -28,7 +28,7 @@ export function VerificationCode() {
       className="flex flex-col gap-y-12 bg-white w-[31%] rounded-2xl px-10 py-12"
     >
       <input type="hidden" name="phone" value={phone} />
-      <p className="text-base text-gray-800">{mockVerificationCode.title}</p>
+      <h2 className="text-base text-gray-800">{mockVerificationCode.title}</h2>
       <div className="flex flex-col items-start gap-y-6">
         <div className="flex flex-col gap-y-3">
           <p className="text-sm text-gray-900">کد تایید برای شماره {phone} پیامک شد</p>

@@ -9,39 +9,37 @@ import Link from "next/link";
 
 export function HeaderLinks() {
   return (
-    <div className="hidden lg:flex gap-x-6 bg-white px-[8%] py-5">
+    <nav className="hidden lg:flex gap-x-6 bg-white px-[8%] py-5">
       {mockHeaderLinks.map((item) => (
         <div key={item.id}>
           {item.hover ? (
             <HoverCard>
               <HoverCardTrigger>
-                <div className="flex items-center gap-x-2 cursor-pointer">
+                <button type="button" className="flex items-center gap-x-2 cursor-pointer">
                   {item.icon}
                   <p
                     className={`text-sm xl:text-base ${item.color ? "text-primary border-l pl-5" : "text-gray-600"}`}
                   >
                     {item.title}
                   </p>
-                </div>
+                </button>
               </HoverCardTrigger>
               <HoverCardContent>
                 <HeaderMegaMenuTabs />
               </HoverCardContent>
             </HoverCard>
           ) : (
-            <Link href={item.href}>
-              <div className="flex items-center gap-x-2 cursor-pointer">
-                {item.icon}
-                <p
-                  className={`text-sm xl:text-base ${item.color ? "text-primary border-l pl-5" : "text-gray-600"}`}
-                >
-                  {item.title}
-                </p>
-              </div>
+            <Link href={item.href} className="flex items-center gap-x-2 cursor-pointer">
+              {item.icon}
+              <p
+                className={`text-sm xl:text-base ${item.color ? "text-primary border-l pl-5" : "text-gray-600"}`}
+              >
+                {item.title}
+              </p>
             </Link>
           )}
         </div>
       ))}
-    </div>
+    </nav>
   );
 }

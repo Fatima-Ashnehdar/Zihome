@@ -12,15 +12,15 @@ const shoppingCard = {
 
 export function ShoppingCartPag() {
   return (
-    <div className="flex flex-col gap-y-12 py-8 mt-[13%]">
+    <section className="flex flex-col gap-y-12 py-8 mt-[13%]">
       <div className="flex flex-col gap-y-7">
         <div className="flex gap-x-3">
           <ShoppingCart className="text-gray-600" />
-          <p className="text-base text-gray-900">{shoppingCard.title}</p>
+          <h2 className="text-base text-gray-900">{shoppingCard.title}</h2>
         </div>
         <Separator />
       </div>
       <ShoppingCartTabs />
-    </div>
+    </section>
   );
 }

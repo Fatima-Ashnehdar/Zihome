@@ -11,7 +11,7 @@ export function AddressInformationTitle() {
     <div className="flex justify-between items-center">
       <div className="flex gap-x-3">
         <MapPin className="text-gray-600" />
-        <p className="text-base text-gray-900">{addressInformation.title}</p>
+        <h2 className="text-base text-gray-900">{addressInformation.title}</h2>
       </div>
       <Button variant={"outline"} size={"xl"} className="border-none">
         <div className="flex gap-x-2">

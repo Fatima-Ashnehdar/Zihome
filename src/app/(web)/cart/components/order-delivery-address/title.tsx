@@ -21,7 +21,7 @@ export function Title() {
   return (
     <div className="flex flex-col gap-y-3">
       <div className="flex  justify-between items-center">
-        <p className="text-lg text-gray-700">{deliveryDetails.title}</p>
+        <h2 className="text-lg text-gray-700">{deliveryDetails.title}</h2>
         <Button variant={"link"} onClick={() => setPage("shopping-cart")}>
           <div className="flex items-center gap-x-4">
             <p>بازگشت به سبد خرید</p>

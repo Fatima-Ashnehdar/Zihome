@@ -36,7 +36,7 @@ export function Register() {
       className="flex flex-col gap-y-12 bg-white w-[31%] rounded-2xl px-10 py-12"
     >
       <div className="flex flex-col gap-y-4">
-        <p className="text-base text-gray-800">{mockRegister.title}</p>
+        <h2 className="text-base text-gray-800">{mockRegister.title}</h2>
         <p className="text-sm text-gray-800">{mockRegister.text}</p>
       </div>
       <div className="flex flex-col gap-y-8">

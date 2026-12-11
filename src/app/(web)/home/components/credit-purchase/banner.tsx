@@ -10,7 +10,7 @@ import Link from "next/link";
 
 export function BannerCreditPurchase() {
   return (
-    <div className="flex flex-col gap-y-3 sm:flex-row gap-x-3 xl:gap-x-6 aspect-4/1">
+    <section className="flex flex-col gap-y-3 sm:flex-row gap-x-3 xl:gap-x-6 aspect-4/1">
       {mockBannerCreditPurchase.description.map((item) =>
         item.direction === "right" ? (
           <div
@@ -94,6 +94,6 @@ export function BannerCreditPurchase() {
           </div>
         ),
       )}
-    </div>
+    </section>
   );
 }

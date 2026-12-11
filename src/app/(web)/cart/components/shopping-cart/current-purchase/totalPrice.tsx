@@ -1,6 +1,6 @@
 /**@format */
 
-import { toRialMoney } from "@/app/products/(shop)/utils/index";
+import { toRialMoney } from "@/app/(web)/products/(shop)/utils";
 
 import { mockTotalPrice } from "../../../data/mock-cart";
 

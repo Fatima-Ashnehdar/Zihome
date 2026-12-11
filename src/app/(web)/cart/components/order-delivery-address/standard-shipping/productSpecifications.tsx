@@ -15,7 +15,7 @@ export function ProductSpecifications() {
       <div className="flex flex-col gap-y-3">
         <div className="flex items-center gap-x-3">
           <Truck className="text-gray-500" />
-          <p className="text-base text-gray-800">{productSpecifications.title}</p>
+          <h2 className="text-base text-gray-800">{productSpecifications.title}</h2>
         </div>
         <p className="text-sm text-gray-500 pr-9">{productSpecifications.text}</p>
       </div>

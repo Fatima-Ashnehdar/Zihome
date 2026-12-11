@@ -12,7 +12,7 @@ const selectPaymentMethod = {
 export function SelectPaymentMethod() {
   return (
     <div className="flex flex-col gap-y-4">
-      <p className="text-base text-gray-950">{selectPaymentMethod.title}</p>
+      <h2 className="text-base text-gray-950">{selectPaymentMethod.title}</h2>
       <div className="flex flex-col gap-y-5 border rounded-xl py-9 px-7 bg-white">
         <div className="flex items-center gap-x-5">
           <Checkbox id="terms-checkbox-desc" name="terms-checkbox-desc" defaultChecked />

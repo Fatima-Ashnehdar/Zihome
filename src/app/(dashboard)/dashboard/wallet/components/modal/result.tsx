@@ -30,7 +30,7 @@ export function ModalResult() {
         <DialogContent className="sm:max-w-xl h-[60%]">
           <DialogHeader>
             <DialogTitle>
-              <p className="text-base text-gray-950 font-normal">{modalResendCode.title}</p>
+              <h2 className="text-base text-gray-950 font-normal">{modalResendCode.title}</h2>
             </DialogTitle>
             <Separator className="my-2" />
           </DialogHeader>

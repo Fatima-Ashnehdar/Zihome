@@ -1,25 +1,4 @@
-const activities = [
-  {
-    user: "Ali Ahmadi",
-    action: "Created an account",
-    date: "2 min ago",
-  },
-  {
-    user: "Sara Mohammadi",
-    action: "Purchased a product",
-    date: "15 min ago",
-  },
-  {
-    user: "Reza Karimi",
-    action: "Updated profile",
-    date: "1 hour ago",
-  },
-  {
-    user: "Maryam Hosseini",
-    action: "Created an order",
-    date: "2 hours ago",
-  },
-];
+import { activities } from "../data/mock-dashboardLayout";
 
 export default function RecentActivity() {
   return (
@@ -27,7 +6,6 @@ export default function RecentActivity() {
       <div className="border-b p-5">
         <h3 className="font-semibold">Recent Activity</h3>
       </div>
-
       <div className="divide-y">
         {activities.map((item) => (
           <div key={item.user} className="flex items-center justify-between p-5">

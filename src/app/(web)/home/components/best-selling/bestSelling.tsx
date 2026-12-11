@@ -11,9 +11,9 @@ interface PropsCard {
 
 export function BestSelling({ products }: PropsCard) {
   return (
-    <div className="flex flex-col gap-y-1 md:gap-y-3 xl:gap-y-5">
+    <section className="flex flex-col gap-y-1 md:gap-y-3 xl:gap-y-5">
       <ProductsTitle />
       <ProductsTab products={products} />
-    </div>
+    </section>
   );
 }

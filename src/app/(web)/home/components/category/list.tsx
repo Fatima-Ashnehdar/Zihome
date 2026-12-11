@@ -6,7 +6,7 @@ import { CategoryCard } from "./card";
 
 export function CategoryList() {
   return (
-    <div className="flex flex-col gap-y-2 xs:gap-y-3 lg:gap-y-4 2xl:gap-y-6">
+    <section className="flex flex-col gap-y-2 xs:gap-y-3 lg:gap-y-4 2xl:gap-y-6">
       <p className="text-base sm:text-lg lg:text-2xl 2xl:text-3xl text-gray-900 text-center">
         {mockCategory.title}
       </p>
@@ -20,6 +20,6 @@ export function CategoryList() {
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 }

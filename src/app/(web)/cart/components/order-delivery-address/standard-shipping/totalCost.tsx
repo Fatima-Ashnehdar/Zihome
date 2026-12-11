@@ -1,6 +1,6 @@
 /**@format */
 
-import { toRialMoney } from "@/app/products/(shop)/utils/index";
+import { toRialMoney } from "@/app/(web)/products/(shop)/utils";
 
 const totalCost = {
   title: "مجموع هزینه ارسال",
@@ -10,7 +10,7 @@ const totalCost = {
 export function TotalCost() {
   return (
     <div className="flex flex-col gap-y-4">
-      <p className="text-base text-gray-950">{totalCost.title}</p>
+      <h2 className="text-base text-gray-950">{totalCost.title}</h2>
       <p className="text-sm text-gray-600">{toRialMoney(totalCost.price)} تومان</p>
     </div>
   );

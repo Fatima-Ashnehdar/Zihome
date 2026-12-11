@@ -10,10 +10,10 @@ const nextPurchase = {
 
 export function NextPurchase() {
   return (
-    <div className="flex flex-col items-center justify-center gap-y-7 py-20">
+    <section className="flex flex-col items-center justify-center gap-y-7 py-20">
       <ShoppingCart className="size-20 text-gray-200" />
-      <p className="text-base text-gray-900">{nextPurchase.title}</p>
+      <h2 className="text-base text-gray-900">{nextPurchase.title}</h2>
       <p className="text-sm text-gray-600">{nextPurchase.paragraph}</p>
-    </div>
+    </section>
   );
 }

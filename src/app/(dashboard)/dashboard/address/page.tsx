@@ -4,8 +4,8 @@ import { AddressInformation } from "./components/addressInformation/addressInfor
 
 export default function DashboardAddress() {
   return (
-    <div>
+    <main>
       <AddressInformation />
-    </div>
+    </main>
   );
 }

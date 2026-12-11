@@ -38,7 +38,7 @@ export function EditAddressModal() {
         <DialogContent className="sm:max-w-4xl h-[80%]">
           <DialogHeader>
             <DialogTitle>
-              <p className="text-base text-gray-950 font-normal">{editAddressModal.title}</p>
+              <h2 className="text-base text-gray-950 font-normal">{editAddressModal.title}</h2>
             </DialogTitle>
             <Separator className="my-2" />
           </DialogHeader>

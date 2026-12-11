@@ -12,7 +12,7 @@ import { Plus, Trash2 } from "lucide-react";
 
 import picture from "@public/pictures/cart/main-pic.png";
 
-import { toRialMoney } from "@/app/products/(shop)/utils/index";
+import { toRialMoney } from "@/app/(web)/products/(shop)/utils";
 
 export function ProductDetails() {
   const [counter, setCounter] = useState<number>(2);
