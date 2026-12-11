@@ -23,14 +23,15 @@ export function ChangePassword() {
   return (
     <form
       action={action}
-      className="flex flex-col gap-y-12 bg-white w-[31%] rounded-2xl px-10 py-12"
+      className="flex flex-col gap-y-6 md:gap-y-8 2xl:gap-y-12 bg-white w-70 xs:w-90 md:w-100 lg:w-110 rounded-md lg:rounded-lg xl:rounded-2xl 
+      px-4 sm:px-6 lg:px-8 2xl:px-10 py-4 sm:py-6 lg:py-5 xl:gap-y-6 2xl:py-10"
     >
       <h2 className="text-base text-gray-800">{mockChangePassword.title}</h2>
       <div className="flex flex-col gap-y-6">
         <div className="flex flex-col gap-y-2 relative">
-          <p className="text-sm text-gray-900">{mockChangePassword.labelFirst}</p>
+          <p className="text-xs md:text-sm text-gray-900">{mockChangePassword.labelFirst}</p>
           <Input
-            className="h-11"
+            className="h-11 text-xs sm:text-sm lg:text-base rounded-md"
             id="password"
             name="password"
             type={showPasswordFirst ? "text" : "password"}
@@ -39,26 +40,26 @@ export function ChangePassword() {
             type="button"
             variant="ghost"
             onClick={() => setShowPasswordFirst((prev) => !prev)}
-            className="absolute top-8.5 left-1"
+            className="absolute top-7.5 lg:top-8.5 left-1"
           >
             {showPasswordFirst ? (
-              <EyeOff className="size-5 text-gray-500" />
+              <Eye className="size-4 lg:size-5 text-gray-500" />
             ) : (
-              <Eye className="size-5 text-gray-500" />
+              <EyeOff className="size-4 lg:size-5 text-gray-500" />
             )}
           </Button>
         </div>
-        <div className="flex flex-col gap-y-2">
+        <div className="flex flex-col gap-y-2 px-3 lg:px-0">
           {mockChangePassword.lists.map((list) => (
-            <li key={list.id} className="text-sm text-gray-600">
+            <li key={list.id} className="text-xs md:text-sm text-gray-600">
               {list.name}
             </li>
           ))}
         </div>
         <div className="flex flex-col gap-y-2 relative">
-          <p className="text-sm text-gray-900">{mockChangePassword.labelSecond}</p>
+          <p className="text-xs md:text-sm text-gray-900">{mockChangePassword.labelSecond}</p>
           <Input
-            className="h-11"
+            className="h-11 text-xs sm:text-sm lg:text-base rounded-md"
             id="password"
             name="password"
             type={showPasswordSecond ? "text" : "password"}
@@ -67,17 +68,17 @@ export function ChangePassword() {
             type="button"
             variant="ghost"
             onClick={() => setShowPasswordSecond((prev) => !prev)}
-            className="absolute top-8.5 left-1"
+            className="absolute top-7.5 lg:top-8.5 left-1"
           >
             {showPasswordSecond ? (
-              <EyeOff className="size-5 text-gray-500" />
+              <Eye className="size-4 lg:size-5 text-gray-500" />
             ) : (
-              <Eye className="size-5 text-gray-500" />
+              <EyeOff className="size-4 lg:size-5 text-gray-500" />
             )}
           </Button>
         </div>
         <Button variant={"fillDisable"} size={"xl"} onClick={() => setPage("loginWith-password")}>
-          <p>تغییر رمز عبور</p>
+          <p className="text-xs sm:text-sm">تغییر رمز عبور</p>
         </Button>
       </div>
     </form>

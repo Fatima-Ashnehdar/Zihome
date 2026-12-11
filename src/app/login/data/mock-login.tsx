@@ -1,3 +1,5 @@
+import logo from "@public/pictures/login/logo.png";
+
 export const mockRegister = {
   title: "ورود | ثبت نام",
   text: "درود",
@@ -27,4 +29,10 @@ export const mockChangePassword = {
     { id: 3, name: "شامل علامت (ـ+*،×)" },
     { id: 4, name: "شامل یک حرف بزرگ و کوچک" },
   ],
+};
+
+export const mockLoginTitle = {
+  title: "زیبایی به سبک",
+  text: "متنوع ترین کالکشن خانه و آشپزخانه و دکوراسیون",
+  image: logo,
 };
