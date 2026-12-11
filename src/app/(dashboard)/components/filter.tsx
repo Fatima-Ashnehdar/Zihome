@@ -10,7 +10,7 @@ import { DatePickerFirst } from "../dashboard/orders/components/history/datePick
 
 export function Filter() {
   return (
-    <div className="flex items-end gap-x-[6%]">
+    <section className="flex items-end gap-x-[6%]">
       <DatePickerFirst />
       <DatePickerSecond />
       <HistorySelect />
@@ -20,6 +20,6 @@ export function Filter() {
           <p>فیلتر</p>
         </div>
       </Button>
-    </div>
+    </section>
   );
 }

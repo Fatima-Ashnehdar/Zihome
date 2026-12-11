@@ -5,9 +5,9 @@ import { WalletTransactions } from "./components/transactions/Transactions";
 
 export default function DashboardWallet() {
   return (
-    <div className="flex flex-col gap-y-5">
+    <main className="flex flex-col gap-y-5">
       <WalletAccountBalance />
       <WalletTransactions />
-    </div>
+    </main>
   );
 }

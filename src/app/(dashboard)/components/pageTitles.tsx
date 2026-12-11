@@ -12,7 +12,7 @@ export function PageTitle() {
 
   return (
     <div>
-      <p className="text-base text-gray-700">{pageTitle}</p>
+      <h2 className="text-base text-gray-700">{pageTitle}</h2>
     </div>
   );
 }

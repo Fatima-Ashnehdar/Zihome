@@ -6,7 +6,7 @@ import { mockHeaderDiscount } from "../data/mockLayout";
 
 export function HeaderDiscount() {
   return (
-    <div className="flex justify-between bg-gray-900 px-[8%] py-3">
+    <section className="flex justify-between bg-gray-900 px-[8%] py-3">
       <div className="flex items-center gap-x-1 xs:gap-x-2 sm:gap-x-3">
         <p className="text-[7px] xs:text-[10px] md:text-xs lg:text-sm text-white">
           {mockHeaderDiscount.title}
@@ -25,6 +25,6 @@ export function HeaderDiscount() {
           {mockHeaderDiscount.sell}
         </p>
       </div>
-    </div>
+    </section>
   );
 }

@@ -12,7 +12,7 @@ import Link from "next/link";
 export function BlogTitle() {
   return (
     <div className="flex items-center justify-between gap-x-1 sm:gap-x-3 lg:gap-x-5">
-      <p className="text-sm sm:text-base text-primary">{mockBlog.title}</p>
+      <h2 className="text-sm sm:text-base text-primary">{mockBlog.title}</h2>
       <Separator className="hidden xs:flex flex-1" />
       <Link href={"/blog"}>
         <Button variant={"link"} className="shrink-0 px-0">

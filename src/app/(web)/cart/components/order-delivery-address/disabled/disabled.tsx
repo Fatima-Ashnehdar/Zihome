@@ -5,9 +5,9 @@ import { DisabledTabs } from "./tabs";
 
 export function Disabled() {
   return (
-    <div className="flex flex-col gap-y-7">
+    <section className="flex flex-col gap-y-7">
       <DisabledTabs />
       <DisabledSendingProducts />
-    </div>
+    </section>
   );
 }

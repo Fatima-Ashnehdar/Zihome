@@ -9,7 +9,7 @@ import { mockTabsListMenu } from "@/layout/data/mockLayout";
 
 export function HeaderMegaMenuTabs() {
   return (
-    <div dir="rtl" className="px-28 py-8">
+    <section dir="rtl" className="px-28 py-8">
       <Tabs defaultValue="furniture" orientation="vertical" className="flex gap-x-6">
         <TabsList variant={"line"}>
           <div className="flex flex-col gap-y-2">
@@ -55,6 +55,6 @@ export function HeaderMegaMenuTabs() {
           <KitchenAppliances />
         </TabsContent>
       </Tabs>
-    </div>
+    </section>
   );
 }

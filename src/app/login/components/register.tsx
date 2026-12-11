@@ -24,9 +24,9 @@ export function Register() {
       className="flex flex-col gap-y-8 sm:gap-y-10 2xl:gap-y-12 bg-white w-70 xs:w-90 md:w-100 lg:w-110 rounded-md lg:rounded-lg xl:rounded-xl px-4 
       sm:px-6 lg:px-8 2xl:px-10 py-4 xs:py-6 sm:py-8 xl:py-10"
     >
-      <div className="flex flex-col gap-y-3 xs:gap-y- sm:gap-y-4">
-        <p className="text-sm sm:text-base text-gray-800">{mockRegister.title}</p>
-        <p className="text-[13px] sm:text-sm text-gray-800">{mockRegister.text}</p>
+      <div className="flex flex-col gap-y-4">
+        <h2 className="text-base text-gray-800">{mockRegister.title}</h2>
+        <p className="text-sm text-gray-800">{mockRegister.text}</p>
       </div>
       <div className="flex flex-col gap-y-3 sm:gap-y-4 lg:gap-y-6 2xl:gap-y-8">
         <div className="flex flex-col gap-y-2 relative">

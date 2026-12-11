@@ -1,6 +1,6 @@
 /**@format */
 
-import { toRialMoney } from "@/app/products/(shop)/utils/index";
+import { toRialMoney } from "@/app/(web)/products/(shop)/utils";
 
 import { mockSelectDay } from "@/app/(web)/cart/data/mock-cart";
 
@@ -11,7 +11,7 @@ export function SelectDay() {
     <div className="flex flex-col gap-y-5">
       <div className="flex items-center gap-x-2">
         <CalendarDays className="size-5 text-gray-600" />
-        <p className="text-base text-gray-950">{mockSelectDay.title}</p>
+        <h2 className="text-base text-gray-950">{mockSelectDay.title}</h2>
       </div>
       <div className="flex gap-x-5">
         {mockSelectDay.days.map((item) => (

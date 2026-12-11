@@ -6,8 +6,8 @@ import { Info } from "lucide-react";
 
 export function PaymentDetails() {
   return (
-    <div className="flex flex-col gap-y-5 border rounded-xl py-9 px-7 bg-white">
-      <p className="text-base text-gray-900">{mockPaymentDetails.title}</p>
+    <section className="flex flex-col gap-y-5 border rounded-xl py-9 px-7 bg-white">
+      <h2 className="text-base text-gray-900">{mockPaymentDetails.title}</h2>
       <div className="flex justify-between">
         {mockPaymentDetails.details.map((item) => (
           <div key={item.id} className="flex items-center gap-x-3">
@@ -20,6 +20,6 @@ export function PaymentDetails() {
         <Info className="size-5 text-red-600" />
         <p className="text-base text-gray-900">{mockPaymentDetails.notice}</p>
       </div>
-    </div>
+    </section>
   );
 }

@@ -13,7 +13,7 @@ type AccountInformationProps = {
 
 export function AccountInformation({ onEdit }: AccountInformationProps) {
   return (
-    <div className="flex flex-col gap-y-4 border rounded-xl px-5 py-7">
+    <section className="flex flex-col gap-y-4 border rounded-xl px-5 py-7">
       <div className="flex justify-between">
         <p>{accountInformation.title}</p>
         <Button variant={"outline"} size={"xl"} onClick={onEdit} className="border-none">
@@ -27,12 +27,12 @@ export function AccountInformation({ onEdit }: AccountInformationProps) {
       <div className="grid grid-cols-2">
         {accountInformation.information.map((item) => (
           <div key={item.id} className="flex flex-col gap-y-1.5">
-            <p className="text-base text-gray-600">{item.title}</p>
+            <h2 className="text-base text-gray-600">{item.title}</h2>
             <p className="text-base text-gray-900">{item.text}</p>
             {item.border && <Separator className="my-4" />}
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 }

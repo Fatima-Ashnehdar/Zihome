@@ -17,11 +17,11 @@ const paymentResult = {
 
 export function PaymentResult() {
   return (
-    <div className="flex items-center justify-between border rounded-xl py-9 px-7 bg-white">
+    <section className="flex items-center justify-between border rounded-xl py-9 px-7 bg-white">
       <div className="flex flex-col gap-y-9">
         <div className="flex items-center gap-x-2">
           <OctagonX className="size-8 text-red-600" />
-          <p className="text-base text-red-600">{paymentResult.title}</p>
+          <h2 className="text-base text-red-600">{paymentResult.title}</h2>
         </div>
         <div className="flex flex-col gap-y-4">
           <p className="text-base text-gray-600">{paymentResult.placeOrder}</p>
@@ -41,6 +41,6 @@ export function PaymentResult() {
       <div className="w-[30%]">
         <Image alt="payment-failed" src={picture} />
       </div>
-    </div>
+    </section>
   );
 }

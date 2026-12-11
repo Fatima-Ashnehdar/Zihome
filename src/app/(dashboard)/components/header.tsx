@@ -10,7 +10,7 @@ export default function Header() {
   return (
     <header className="fixed w-full top-0 z-10 flex h-16 items-center justify-between border-b bg-white px-[8%]">
       <div className="flex gap-x-2">
-        <p className="text-base text-gray-700">{dashboardTitle.title}</p>
+        <h2 className="text-base text-gray-700">{dashboardTitle.title}</h2>
         <PageTitle />
       </div>
       <div className="flex items-center gap-3">

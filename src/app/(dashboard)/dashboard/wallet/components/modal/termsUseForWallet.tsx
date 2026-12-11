@@ -27,7 +27,9 @@ export function ModalTermsUseForWallet() {
         <DialogContent className="sm:max-w-xl">
           <DialogHeader>
             <DialogTitle>
-              <p className="text-base text-gray-950 font-normal">{modalTermsUseForWallet.title}</p>
+              <h2 className="text-base text-gray-950 font-normal">
+                {modalTermsUseForWallet.title}
+              </h2>
             </DialogTitle>
             <Separator className="my-2" />
           </DialogHeader>

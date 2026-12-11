@@ -10,7 +10,7 @@ import { ChevronDown } from "lucide-react";
 export function Conclusion() {
   return (
     <div className="flex flex-col gap-y-4 ">
-      <p className="text-base text-gray-950">{mockConclusion.title}</p>
+      <h2 className="text-base text-gray-950">{mockConclusion.title}</h2>
       <div className="flex flex-col gap-y-6 border rounded-xl py-9 px-7 bg-white">
         <div className="flex justify-between">
           {mockConclusion.description.map((item) => (

@@ -33,3 +33,26 @@ export const pageTitles: Record<string, string> = {
   "/dashboard/change-password": "تغییر رمز عبور",
   "/dashboard/edit-profile": "ویرایش پروفایل",
 };
+
+export const activities = [
+  {
+    user: "Ali Ahmadi",
+    action: "Created an account",
+    date: "2 min ago",
+  },
+  {
+    user: "Sara Mohammadi",
+    action: "Purchased a product",
+    date: "15 min ago",
+  },
+  {
+    user: "Reza Karimi",
+    action: "Updated profile",
+    date: "1 hour ago",
+  },
+  {
+    user: "Maryam Hosseini",
+    action: "Created an order",
+    date: "2 hours ago",
+  },
+];

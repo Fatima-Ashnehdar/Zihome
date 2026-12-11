@@ -28,8 +28,8 @@ export function LoginWithPassword() {
       className="flex flex-col gap-y-6 md:gap-y-8 lg:gap-y-10 2xl:gap-y-12 bg-white w-70 xs:w-90 md:w-100 lg:w-110 rounded-md lg:rounded-lg xl:rounded-2xl 
       px-4 sm:px-6 lg:px-8 2xl:px-10 py-4 xs:py-6 sm:py-8 xl:py-10"
     >
-      <p className="text-sm sm:text-base text-gray-800">{mockLoginWithPassword.title}</p>
-      <div className="flex flex-col gap-y-5 sm:gap-y-7 lg:gap-y-9">
+      <h2 className="text-base text-gray-800">{mockLoginWithPassword.title}</h2>
+      <div className="flex flex-col gap-y-9">
         <div className="flex flex-col gap-y-2 relative">
           <p className="text-xs lg:text-sm text-gray-900">{mockLoginWithPassword.label}</p>
           <Input

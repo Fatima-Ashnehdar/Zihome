@@ -5,7 +5,7 @@ import { Separator } from "@/components/ui/separator";
 
 import { mockTotalPrice } from "../../data/mock-cart";
 
-import { toRialMoney } from "@/app/products/(shop)/utils/index";
+import { toRialMoney } from "@/app/(web)/products/(shop)/utils";
 
 import { Truck } from "lucide-react";
 

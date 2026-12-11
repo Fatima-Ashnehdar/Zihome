@@ -26,8 +26,8 @@ export function ChangePassword() {
       className="flex flex-col gap-y-6 md:gap-y-8 2xl:gap-y-12 bg-white w-70 xs:w-90 md:w-100 lg:w-110 rounded-md lg:rounded-lg xl:rounded-2xl 
       px-4 sm:px-6 lg:px-8 2xl:px-10 py-4 sm:py-6 lg:py-5 xl:gap-y-6 2xl:py-10"
     >
-      <p className="text-base text-gray-800">{mockChangePassword.title}</p>
-      <div className="flex flex-col gap-y-5 2xl:gap-y-6">
+      <h2 className="text-base text-gray-800">{mockChangePassword.title}</h2>
+      <div className="flex flex-col gap-y-6">
         <div className="flex flex-col gap-y-2 relative">
           <p className="text-xs md:text-sm text-gray-900">{mockChangePassword.labelFirst}</p>
           <Input

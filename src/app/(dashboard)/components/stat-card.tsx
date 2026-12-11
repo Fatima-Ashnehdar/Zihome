@@ -7,8 +7,7 @@ type StatCardProps = {
 export default function StatCard({ title, value, change }: StatCardProps) {
   return (
     <div className="rounded-xl border bg-white p-5">
-      <p className="text-sm text-gray-500">{title}</p>
-
+      <h2 className="text-sm text-gray-500">{title}</h2>
       <div className="mt-2 flex items-end justify-between">
         <h3 className="text-2xl font-bold">{value}</h3>
 
